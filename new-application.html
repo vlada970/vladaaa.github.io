@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Корочки.есть - Новая заявка</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <a href="index.html" class="logo">Корочки.есть</a>
+            <nav>
+                <a href="applications.html">Мои заявки</a>
+                <a href="new-application.html" class="active">Новая заявка</a>
+                <a href="#" onclick="logout()">Выйти</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <div class="card">
+            <h2>Новая заявка</h2>
+            <form onsubmit="submitApp(); return false;">
+                <input type="text" id="appCourse" placeholder="Название курса" required>
+                <input type="date" id="appDate" required>
+                <select id="appPayment" required>
+                    <option value="">Способ оплаты</option>
+                    <option value="Наличными">Наличными</option>
+                    <option value="Перевод по номеру телефона">Перевод по номеру телефона</option>
+                </select>
+                <button type="submit">Отправить</button>
+            </form>
+            <div id="appSuccess" class="success" style="display:none;">Заявка отправлена!</div>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

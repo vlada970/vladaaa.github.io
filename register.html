@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Корочки.есть - Регистрация</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <a href="index.html" class="logo">Корочки.есть</a>
+            <nav>
+                <a href="index.html">Вход</a>
+                <a href="register.html" class="active">Регистрация</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <div class="card">
+            <h2>Регистрация</h2>
+            <div id="regError" class="error" style="display:none;"></div>
+            <form onsubmit="registerUser(); return false;">
+                <input type="text" id="regLogin" placeholder="Логин (латиница, >=6 символов)" required>
+                <input type="password" id="regPass" placeholder="Пароль (>=8 символов)" required>
+                <input type="text" id="regName" placeholder="ФИО (кириллица)" required>
+                <input type="text" id="regPhone" placeholder="Телефон 8(ХХХ)ХХХ-ХХ-ХХ" required>
+                <input type="email" id="regEmail" placeholder="Email" required>
+                <button type="submit">Зарегистрироваться</button>
+            </form>
+            <p class="link-text">
+                <a href="index.html">Уже есть аккаунт? Войти</a>
+            </p>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

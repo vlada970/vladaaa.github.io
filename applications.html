@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Корочки.есть - Мои заявки</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <a href="index.html" class="logo">Корочки.есть</a>
+            <nav>
+                <a href="applications.html" class="active">Мои заявки</a>
+                <a href="new-application.html">Новая заявка</a>
+                <a href="#" onclick="logout()">Выйти</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <div class="card">
+            <h2>Мои заявки</h2>
+            <div id="appsList"></div>
+            
+            <hr>
+            
+            <h3>Оставить отзыв</h3>
+            <form onsubmit="submitReview(); return false;">
+                <textarea id="reviewText" rows="3" placeholder="Напишите отзыв о качестве обучения..."></textarea>
+                <button type="submit">Отправить отзыв</button>
+            </form>
+            <div id="reviewSuccess" class="success" style="display:none;">Спасибо за отзыв!</div>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

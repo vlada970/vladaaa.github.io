@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Корочки.есть - Вход</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <a href="index.html" class="logo">Корочки.есть</a>
+            <nav>
+                <a href="index.html" class="active">Вход</a>
+                <a href="register.html">Регистрация</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+
+        <!-- СЛАЙДЕР -->
+        <div class="slider-container">
+            <div class="slider">
+                <div class="slide active">
+                    <img src="один.png" alt="Курсы нейросетей">
+                    <div class="slide-text">
+                        <h3>Нейросети с нуля</h3>
+                        <p>Изучите современные технологии искусственного интеллекта</p>
+                    </div>
+                </div>
+                <div class="slide">
+                    <img src="дваа.png" alt="Программирование">
+                    <div class="slide-text">
+                        <h3>Программирование</h3>
+                        <p>Освойте востребованные языки программирования</p>
+                    </div>
+                </div>
+                <div class="slide">
+                    <img src="трии.png" alt="Дизайн">
+                    <div class="slide-text">
+                        <h3>Веб-дизайн</h3>
+                        <p>Создавайте красивые и функциональные сайты</p>
+                    </div>
+                </div>
+            </div>
+
+            <button class="slider-btn prev" onclick="prevSlide()">&#10094;</button>
+            <button class="slider-btn next" onclick="nextSlide()">&#10095;</button>
+
+            <div class="slider-dots">
+                <span class="dot active" onclick="goToSlide(0)"></span>
+                <span class="dot" onclick="goToSlide(1)"></span>
+                <span class="dot" onclick="goToSlide(2)"></span>
+            </div>
+        </div>
+
+        <!-- ФОРМА ВХОДА -->
+        <div class="card">
+            <h2>Авторизация</h2>
+            <div id="loginError" class="error" style="display:none;"></div>
+            <form onsubmit="loginUser(); return false;">
+                <input type="text" id="loginInput" placeholder="Логин" required>
+                <input type="password" id="passInput" placeholder="Пароль" required>
+                <button type="submit">Войти</button>
+            </form>
+            <p class="link-text">
+                <a href="register.html">Еще не зарегистрированы? Регистрация</a>
+            </p>
+            <div class="test-data">
+                <p><b>Тестовые данные:</b></p>
+                <p>user123 / 123456</p>
+                <p>Admin / KorokNET</p>
+            </div>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
